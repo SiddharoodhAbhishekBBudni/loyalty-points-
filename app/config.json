@@ -1,0 +1,53 @@
+{
+  "event_rules": {
+    "deposit": {
+      "mode": "amount",
+      "points_per_unit": 10,
+      "unit_amount": 100,
+      "cap": 500
+    },
+    "purchase": {
+      "mode": "amount",
+      "points_per_unit": 5,
+      "unit_amount": 50,
+      "cap": 300
+    },
+    "referral": {
+      "mode": "flat",
+      "points": 250,
+      "cap": 250
+    },
+    "withdrawal": {
+      "mode": "flat",
+      "points": 0,
+      "cap": 0
+    }
+  },
+  "multipliers": [
+    {
+      "name": "weekend_double_points",
+      "type": "weekend",
+      "factor": 2,
+      "applies_to": ["deposit", "purchase", "referral"]
+    }
+  ],
+  "rewards": {
+    "coffee": {
+      "name": "Coffee Voucher",
+      "cost": 100
+    },
+    "movie": {
+      "name": "Movie Ticket",
+      "cost": 350
+    },
+    "gift_card_10": {
+      "name": "$10 Gift Card",
+      "cost": 750
+    },
+    "premium_support": {
+      "name": "Premium Support Credit",
+      "cost": 1200
+    }
+  }
+}
+
